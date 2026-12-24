@@ -1,5 +1,3 @@
-![A list of habits, set like the credits of a film](pictures/habit.png)
-
 # Habit
 
 *Life is like a movie, live it like a movie.*
