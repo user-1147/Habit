@@ -1,10 +1,12 @@
 # Habit
 
-*Life is like a movie, live it like a movie.*
+A quiet list for the things you want to do every day.
 
-A quiet habit tracker for the Mac that looks like film credits. It's free, there is no account, and your habits stay on your Mac.
+Open it, click what you've done, close it. It doesn't want more of your day than that, and it won't call you back unless you ask it to.
 
 **[Download Habit](../../releases/latest)** for macOS 15 or newer
+
+Free, no account. Your habits stay on your Mac.
 
 ## How it works
 
