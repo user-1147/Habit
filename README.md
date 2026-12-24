@@ -2,8 +2,6 @@
 
 A quiet list for the things you want to do every day.
 
-![Habit: a list of twenty habits in white letters on black. Eighteen are crossed off, two are still to do.](Habit.png)
-
 Open it, click what you've done, close it. It doesn't want more of your day than that, and it won't call you back unless you ask it to.
 
 **[Download Habit](../../releases/latest)** for macOS 15 or newer
@@ -15,7 +13,9 @@ Free, no account. Your habits stay on your Mac.
 - **Type a habit** and press Enter.
 - **Click it** when it's done. The number on the left counts your days in a row, and every bright dot is a day you did it.
 - **Only once?** Name a day, like *Call the dentist tomorrow 15:00*. You get one reminder, and it's gone the day after it's done. Dutch works too: *Bel de tandarts morgen 15:00*.
-- **Right-click** a habit for daily reminders, to put a space above it and make groups, or to rename, move or delete it.
+- **Drag it** to another place in the list.
+- **Forgot to click?** Right-click the habit and choose *Done Yesterday*.
+- **Right-click** also for daily reminders, to put a space above a habit and make groups, or to rename or delete it. A reminder stays quiet when you've already done it.
 
 ## Opening it the first time
 
