@@ -2,6 +2,8 @@
 
 A quiet list for the things you want to do every day.
 
+![Habit: a list of twenty habits in white letters on black. Eighteen are crossed off, two are still to do.](Habit.png)
+
 Open it, click what you've done, close it. It doesn't want more of your day than that, and it won't call you back unless you ask it to.
 
 **[Download Habit](../../releases/latest)** for macOS 15 or newer
