@@ -11,7 +11,7 @@ A quiet habit tracker for the Mac that looks like film credits. It's free, there
 - **Type a habit** and press Enter.
 - **Click it** when it's done. The number on the left counts your days in a row, and every bright dot is a day you did it.
 - **Only once?** Name a day, like *Call the dentist tomorrow 15:00*. You get one reminder, and it's gone the day after it's done. Dutch works too: *Bel de tandarts morgen 15:00*.
-- **Right-click** a habit for daily reminders, or to rename, move or delete it.
+- **Right-click** a habit for daily reminders, to put a space above it and make groups, or to rename, move or delete it.
 
 ## Opening it the first time
 
