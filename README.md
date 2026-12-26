@@ -2,7 +2,7 @@
 
 A quiet list for the things you want to do every day.
 
-Open it, click what you've done, close it. It doesn't want more of your day than that, and it won't call you back unless you ask it to.
+Open it, click what you've done, and when it's all done, Habit sends you on your way. It doesn't want more of your day than that, and it won't call you back unless you ask it to.
 
 **[Download Habit](../../releases/latest)** for macOS 15 or newer
 
